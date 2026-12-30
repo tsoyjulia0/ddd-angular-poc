@@ -1,0 +1,1691 @@
+{
+  "layered": {
+    "members": 56,
+    "localMembers": 35,
+    "localShare": 0.625,
+    "meanForeignDomains": 0.4642857142857143,
+    "maxForeignDomains": 3,
+    "meanFilesToFix": 2.017857142857143,
+    "escaping": [
+      "Order.id [orders] -> users",
+      "Order.total [orders] -> users",
+      "Order.status [orders] -> users",
+      "Product.id [catalog] -> orders, users",
+      "Product.name [catalog] -> orders",
+      "Product.price [catalog] -> orders",
+      "Product.stock [catalog] -> orders",
+      "User.id [users] -> catalog, orders",
+      "User.name [users] -> auth, orders",
+      "User.role [users] -> auth",
+      "User.address [users] -> orders",
+      "CartService.add [orders] -> catalog",
+      "CartService.clear [orders] -> auth",
+      "OrderService.getOrders [orders] -> users",
+      "OrderService.hasPurchased [orders] -> catalog",
+      "OrderService.getTotalSpent [orders] -> users",
+      "ProductService.loadProducts [catalog] -> orders",
+      "ProductService.getProduct [catalog] -> orders",
+      "ProductService.getRecommendations [catalog] -> users",
+      "UserService.currentUser [users] -> auth, catalog, orders",
+      "UserService.getUser [users] -> orders"
+    ],
+    "mutants": [
+      {
+        "member": "adminGuard",
+        "declaredIn": "core/guards/admin.guard.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "app.routes.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "authGuard",
+        "declaredIn": "core/guards/auth.guard.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "app.routes.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "authInterceptor",
+        "declaredIn": "core/interceptors/auth.interceptor.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "app.config.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Credentials.email",
+        "declaredIn": "core/models/auth.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "features/components/login/login.component.ts",
+          "features/components/register/register.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Credentials.password",
+        "declaredIn": "core/models/auth.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "features/components/login/login.component.ts",
+          "features/components/register/register.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Registration.name",
+        "declaredIn": "core/models/auth.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "features/components/register/register.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthResponse.token",
+        "declaredIn": "core/models/auth.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "core/services/auth.service.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthResponse.user",
+        "declaredIn": "core/models/auth.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "core/services/auth.service.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartItem.product",
+        "declaredIn": "core/models/cart.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "core/services/cart.service.ts",
+          "core/services/order.service.ts",
+          "features/components/cart/cart.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartItem.quantity",
+        "declaredIn": "core/models/cart.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "core/services/cart.service.ts",
+          "core/services/order.service.ts",
+          "features/components/cart/cart.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrderItem.productId",
+        "declaredIn": "core/models/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "core/services/order.service.ts",
+          "features/components/order-details/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrderItem.name",
+        "declaredIn": "core/models/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "features/components/order-details/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrderItem.price",
+        "declaredIn": "core/models/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [],
+        "foreign": []
+      },
+      {
+        "member": "OrderItem.quantity",
+        "declaredIn": "core/models/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "features/components/order-details/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Order.id",
+        "declaredIn": "core/models/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "core/services/order.service.ts",
+          "features/components/checkout/checkout.component.ts",
+          "features/components/user-profile/user-profile.component.ts",
+          "features/components/order-history/order-history.component.ts",
+          "features/components/order-details/order-details.component.ts"
+        ],
+        "foreign": [
+          "users"
+        ]
+      },
+      {
+        "member": "Order.userId",
+        "declaredIn": "core/models/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "features/components/order-details/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Order.items",
+        "declaredIn": "core/models/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "core/services/order.service.ts",
+          "features/components/order-details/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Order.total",
+        "declaredIn": "core/models/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "core/services/order.service.ts",
+          "features/components/user-profile/user-profile.component.ts",
+          "features/components/order-history/order-history.component.ts",
+          "features/components/order-details/order-details.component.ts"
+        ],
+        "foreign": [
+          "users"
+        ]
+      },
+      {
+        "member": "Order.status",
+        "declaredIn": "core/models/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "features/components/user-profile/user-profile.component.ts",
+          "features/components/order-history/order-history.component.ts"
+        ],
+        "foreign": [
+          "users"
+        ]
+      },
+      {
+        "member": "Order.createdAt",
+        "declaredIn": "core/models/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [],
+        "foreign": []
+      },
+      {
+        "member": "Product.id",
+        "declaredIn": "core/models/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "core/services/cart.service.ts",
+          "core/services/order.service.ts",
+          "shared/ui/product-card.component.ts",
+          "features/components/product-list/product-list.component.ts",
+          "features/components/user-profile/user-profile.component.ts",
+          "features/components/cart/cart.component.ts"
+        ],
+        "foreign": [
+          "orders",
+          "users"
+        ]
+      },
+      {
+        "member": "Product.name",
+        "declaredIn": "core/models/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "core/services/cart.service.ts",
+          "features/components/product-list/product-list.component.ts",
+          "core/services/order.service.ts",
+          "shared/ui/product-card.component.ts",
+          "features/components/product-details/product-details.component.ts",
+          "features/components/cart/cart.component.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "Product.price",
+        "declaredIn": "core/models/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "core/services/cart.service.ts",
+          "core/services/order.service.ts",
+          "shared/ui/product-card.component.ts",
+          "features/components/product-details/product-details.component.ts",
+          "features/components/cart/cart.component.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "Product.category",
+        "declaredIn": "core/models/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "features/components/product-list/product-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Product.stock",
+        "declaredIn": "core/models/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "core/services/order.service.ts",
+          "features/components/product-details/product-details.component.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "Product.description",
+        "declaredIn": "core/models/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "features/components/product-details/product-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "User.id",
+        "declaredIn": "core/models/user.model.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "core/models/order.model.ts",
+          "core/services/order.service.ts",
+          "features/components/product-details/product-details.component.ts",
+          "features/components/user-profile/user-profile.component.ts",
+          "features/components/user-list/user-list.component.ts",
+          "features/components/order-history/order-history.component.ts"
+        ],
+        "foreign": [
+          "catalog",
+          "orders"
+        ]
+      },
+      {
+        "member": "User.name",
+        "declaredIn": "core/models/user.model.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "core/services/auth.service.ts",
+          "features/components/user-profile/user-profile.component.ts",
+          "shared/ui/header.component.ts",
+          "features/components/user-list/user-list.component.ts",
+          "features/components/order-details/order-details.component.ts"
+        ],
+        "foreign": [
+          "auth",
+          "orders"
+        ]
+      },
+      {
+        "member": "User.email",
+        "declaredIn": "core/models/user.model.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "features/components/user-list/user-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "User.role",
+        "declaredIn": "core/models/user.model.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "core/services/auth.service.ts"
+        ],
+        "foreign": [
+          "auth"
+        ]
+      },
+      {
+        "member": "User.address",
+        "declaredIn": "core/models/user.model.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "features/components/user-profile/user-profile.component.ts",
+          "features/components/checkout/checkout.component.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "AuthService.token",
+        "declaredIn": "core/services/auth.service.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "core/interceptors/auth.interceptor.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthService.isAuthenticated",
+        "declaredIn": "core/services/auth.service.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "core/guards/auth.guard.ts",
+          "shared/ui/header.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthService.isAdmin",
+        "declaredIn": "core/services/auth.service.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "core/guards/admin.guard.ts",
+          "shared/ui/header.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthService.login",
+        "declaredIn": "core/services/auth.service.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "features/components/login/login.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthService.register",
+        "declaredIn": "core/services/auth.service.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "features/components/register/register.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthService.logout",
+        "declaredIn": "core/services/auth.service.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "shared/ui/header.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartService.items",
+        "declaredIn": "core/services/cart.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "core/services/order.service.ts",
+          "features/components/cart/cart.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartService.count",
+        "declaredIn": "core/services/cart.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "shared/ui/header.component.ts",
+          "features/components/cart/cart.component.ts",
+          "features/components/checkout/checkout.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartService.total",
+        "declaredIn": "core/services/cart.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "core/services/order.service.ts",
+          "features/components/cart/cart.component.ts",
+          "features/components/checkout/checkout.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartService.add",
+        "declaredIn": "core/services/cart.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "shared/ui/product-card.component.ts",
+          "features/components/product-details/product-details.component.ts"
+        ],
+        "foreign": [
+          "catalog"
+        ]
+      },
+      {
+        "member": "CartService.remove",
+        "declaredIn": "core/services/cart.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "features/components/cart/cart.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartService.clear",
+        "declaredIn": "core/services/cart.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "core/services/auth.service.ts",
+          "core/services/order.service.ts"
+        ],
+        "foreign": [
+          "auth"
+        ]
+      },
+      {
+        "member": "OrderService.getOrders",
+        "declaredIn": "core/services/order.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "features/components/user-profile/user-profile.component.ts",
+          "features/components/order-history/order-history.component.ts"
+        ],
+        "foreign": [
+          "users"
+        ]
+      },
+      {
+        "member": "OrderService.getOrder",
+        "declaredIn": "core/services/order.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "features/components/order-details/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrderService.hasPurchased",
+        "declaredIn": "core/services/order.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "features/components/product-details/product-details.component.ts"
+        ],
+        "foreign": [
+          "catalog"
+        ]
+      },
+      {
+        "member": "OrderService.getTotalSpent",
+        "declaredIn": "core/services/order.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "features/components/user-list/user-list.component.ts"
+        ],
+        "foreign": [
+          "users"
+        ]
+      },
+      {
+        "member": "OrderService.placeOrder",
+        "declaredIn": "core/services/order.service.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "features/components/checkout/checkout.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "ProductService.products",
+        "declaredIn": "core/services/product.service.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "features/components/product-list/product-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "ProductService.loadProducts",
+        "declaredIn": "core/services/product.service.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "features/components/product-list/product-list.component.ts",
+          "core/services/order.service.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "ProductService.getProduct",
+        "declaredIn": "core/services/product.service.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "core/services/order.service.ts",
+          "features/components/product-details/product-details.component.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "ProductService.getRecommendations",
+        "declaredIn": "core/services/product.service.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "features/components/user-profile/user-profile.component.ts"
+        ],
+        "foreign": [
+          "users"
+        ]
+      },
+      {
+        "member": "UserService.currentUser",
+        "declaredIn": "core/services/user.service.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "core/services/auth.service.ts",
+          "core/services/order.service.ts",
+          "features/components/product-details/product-details.component.ts",
+          "features/components/user-profile/user-profile.component.ts",
+          "features/components/checkout/checkout.component.ts",
+          "features/components/order-history/order-history.component.ts",
+          "shared/ui/header.component.ts"
+        ],
+        "foreign": [
+          "auth",
+          "catalog",
+          "orders"
+        ]
+      },
+      {
+        "member": "UserService.getUser",
+        "declaredIn": "core/services/user.service.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "features/components/order-details/order-details.component.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "UserService.getUsers",
+        "declaredIn": "core/services/user.service.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "features/components/user-list/user-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "UserService.updateUser",
+        "declaredIn": "core/services/user.service.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "features/components/user-profile/user-profile.component.ts"
+        ],
+        "foreign": []
+      }
+    ]
+  },
+  "ddd": {
+    "members": 88,
+    "localMembers": 77,
+    "localShare": 0.875,
+    "meanForeignDomains": 0.19318181818181818,
+    "maxForeignDomains": 3,
+    "meanFilesToFix": 1.7386363636363635,
+    "escaping": [
+      "CustomerContact.name [users] -> orders",
+      "CustomerContact.address [users] -> orders",
+      "CustomerDirectoryPort.getContact [users] -> orders",
+      "DomainEvents.publish [contracts] -> auth, orders, users",
+      "DomainEvents.on [contracts] -> auth, catalog, orders",
+      "ProductSnapshot.productId [catalog] -> orders",
+      "ProductSnapshot.name [catalog] -> orders",
+      "ProductSnapshot.price [catalog] -> orders",
+      "ProductAvailabilityPort.getStock [catalog] -> orders",
+      "SessionUser.id [auth] -> orders, users",
+      "SessionPort.user [auth] -> orders, users"
+    ],
+    "mutants": [
+      {
+        "member": "CustomerContact.name",
+        "declaredIn": "contracts/customer-directory.contract.ts",
+        "owner": "users",
+        "contract": true,
+        "files": [
+          "domains/users/application/users.facade.ts",
+          "domains/orders/presentation/order-details.component.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "CustomerContact.address",
+        "declaredIn": "contracts/customer-directory.contract.ts",
+        "owner": "users",
+        "contract": true,
+        "files": [
+          "domains/users/application/users.facade.ts",
+          "domains/orders/presentation/checkout.component.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "CustomerDirectoryPort.getContact",
+        "declaredIn": "contracts/customer-directory.contract.ts",
+        "owner": "users",
+        "contract": true,
+        "files": [
+          "domains/users/application/users.facade.ts",
+          "domains/orders/application/orders.facade.ts",
+          "shell/composition.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "DomainEvents.publish",
+        "declaredIn": "contracts/domain-events.ts",
+        "owner": "contracts",
+        "contract": true,
+        "files": [
+          "domains/auth/application/auth.facade.ts",
+          "domains/users/application/users.facade.ts",
+          "domains/orders/application/orders.facade.ts"
+        ],
+        "foreign": [
+          "auth",
+          "orders",
+          "users"
+        ]
+      },
+      {
+        "member": "DomainEvents.on",
+        "declaredIn": "contracts/domain-events.ts",
+        "owner": "contracts",
+        "contract": true,
+        "files": [
+          "domains/auth/application/auth.facade.ts",
+          "domains/catalog/application/catalog.facade.ts",
+          "domains/orders/application/cart.facade.ts"
+        ],
+        "foreign": [
+          "auth",
+          "catalog",
+          "orders"
+        ]
+      },
+      {
+        "member": "ProductSnapshot.productId",
+        "declaredIn": "contracts/product-availability.contract.ts",
+        "owner": "catalog",
+        "contract": true,
+        "files": [
+          "domains/catalog/presentation/product-card.component.ts",
+          "domains/orders/application/cart.facade.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "ProductSnapshot.name",
+        "declaredIn": "contracts/product-availability.contract.ts",
+        "owner": "catalog",
+        "contract": true,
+        "files": [
+          "domains/catalog/presentation/product-card.component.ts",
+          "domains/orders/application/cart.facade.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "ProductSnapshot.price",
+        "declaredIn": "contracts/product-availability.contract.ts",
+        "owner": "catalog",
+        "contract": true,
+        "files": [
+          "domains/catalog/presentation/product-card.component.ts",
+          "domains/orders/application/cart.facade.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "ProductAvailabilityPort.getStock",
+        "declaredIn": "contracts/product-availability.contract.ts",
+        "owner": "catalog",
+        "contract": true,
+        "files": [
+          "domains/catalog/application/catalog.facade.ts",
+          "domains/orders/application/orders.facade.ts",
+          "shell/composition.ts"
+        ],
+        "foreign": [
+          "orders"
+        ]
+      },
+      {
+        "member": "SessionUser.id",
+        "declaredIn": "contracts/session.contract.ts",
+        "owner": "auth",
+        "contract": true,
+        "files": [
+          "domains/auth/application/auth.facade.ts",
+          "domains/users/presentation/profile.component.ts",
+          "domains/orders/application/orders.facade.ts",
+          "shell/composition.ts"
+        ],
+        "foreign": [
+          "orders",
+          "users"
+        ]
+      },
+      {
+        "member": "SessionUser.name",
+        "declaredIn": "contracts/session.contract.ts",
+        "owner": "auth",
+        "contract": true,
+        "files": [
+          "domains/auth/application/auth.facade.ts",
+          "shell/composition.ts",
+          "shell/header.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "SessionUser.isAdmin",
+        "declaredIn": "contracts/session.contract.ts",
+        "owner": "auth",
+        "contract": true,
+        "files": [
+          "shared/session.guards.ts",
+          "domains/auth/application/auth.facade.ts",
+          "shell/composition.ts",
+          "shell/header.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "SessionPort.user",
+        "declaredIn": "contracts/session.contract.ts",
+        "owner": "auth",
+        "contract": true,
+        "files": [
+          "shared/session.guards.ts",
+          "domains/auth/application/auth.facade.ts",
+          "domains/users/presentation/profile.component.ts",
+          "domains/orders/application/orders.facade.ts",
+          "shell/composition.ts",
+          "shell/header.component.ts"
+        ],
+        "foreign": [
+          "orders",
+          "users"
+        ]
+      },
+      {
+        "member": "SessionPort.token",
+        "declaredIn": "contracts/session.contract.ts",
+        "owner": "auth",
+        "contract": true,
+        "files": [
+          "domains/auth/application/auth.facade.ts",
+          "shell/composition.ts",
+          "shell/session.interceptor.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "SessionPort.logout",
+        "declaredIn": "contracts/session.contract.ts",
+        "owner": "auth",
+        "contract": true,
+        "files": [
+          "domains/auth/application/auth.facade.ts",
+          "shell/composition.ts",
+          "shell/header.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthFacade.user",
+        "declaredIn": "domains/auth/application/auth.facade.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "shell/composition.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthFacade.token",
+        "declaredIn": "domains/auth/application/auth.facade.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "shell/composition.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthFacade.login",
+        "declaredIn": "domains/auth/application/auth.facade.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "domains/auth/presentation/login.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthFacade.register",
+        "declaredIn": "domains/auth/application/auth.facade.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "domains/auth/presentation/register.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthFacade.logout",
+        "declaredIn": "domains/auth/application/auth.facade.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "shell/composition.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Credentials.email",
+        "declaredIn": "domains/auth/domain/session.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "domains/auth/presentation/login.component.ts",
+          "domains/auth/presentation/register.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Credentials.password",
+        "declaredIn": "domains/auth/domain/session.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "domains/auth/presentation/login.component.ts",
+          "domains/auth/presentation/register.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Registration.name",
+        "declaredIn": "domains/auth/domain/session.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "domains/auth/presentation/register.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Session.token",
+        "declaredIn": "domains/auth/domain/session.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "domains/auth/infrastructure/auth.api.ts",
+          "domains/auth/application/auth.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Session.user",
+        "declaredIn": "domains/auth/domain/session.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "domains/auth/infrastructure/auth.api.ts",
+          "domains/auth/application/auth.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "renameUser",
+        "declaredIn": "domains/auth/domain/session.model.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "domains/auth/application/auth.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthApi.login",
+        "declaredIn": "domains/auth/infrastructure/auth.api.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "domains/auth/application/auth.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "AuthApi.register",
+        "declaredIn": "domains/auth/infrastructure/auth.api.ts",
+        "owner": "auth",
+        "contract": false,
+        "files": [
+          "domains/auth/application/auth.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CatalogFacade.products",
+        "declaredIn": "domains/catalog/application/catalog.facade.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/presentation/product-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CatalogFacade.refresh",
+        "declaredIn": "domains/catalog/application/catalog.facade.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/presentation/product-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CatalogFacade.getProduct",
+        "declaredIn": "domains/catalog/application/catalog.facade.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/presentation/product-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CatalogFacade.getRecommendations",
+        "declaredIn": "domains/catalog/application/catalog.facade.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/presentation/recommendations.widget.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CatalogFacade.getStock",
+        "declaredIn": "domains/catalog/application/catalog.facade.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "shell/composition.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Product.id",
+        "declaredIn": "domains/catalog/domain/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/application/catalog.facade.ts",
+          "domains/catalog/presentation/product-card.component.ts",
+          "domains/catalog/presentation/recommendations.widget.ts",
+          "domains/catalog/presentation/product-details.component.ts",
+          "domains/catalog/presentation/product-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Product.name",
+        "declaredIn": "domains/catalog/domain/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/presentation/product-card.component.ts",
+          "domains/catalog/presentation/product-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Product.price",
+        "declaredIn": "domains/catalog/domain/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/presentation/product-card.component.ts",
+          "domains/catalog/presentation/product-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Product.category",
+        "declaredIn": "domains/catalog/domain/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [],
+        "foreign": []
+      },
+      {
+        "member": "Product.stock",
+        "declaredIn": "domains/catalog/domain/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/application/catalog.facade.ts",
+          "domains/catalog/presentation/product-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Product.description",
+        "declaredIn": "domains/catalog/domain/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/presentation/product-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "categoriesOf",
+        "declaredIn": "domains/catalog/domain/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/presentation/product-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "filterProducts",
+        "declaredIn": "domains/catalog/domain/product.model.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/presentation/product-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CatalogApi.list",
+        "declaredIn": "domains/catalog/infrastructure/catalog.api.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/application/catalog.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CatalogApi.get",
+        "declaredIn": "domains/catalog/infrastructure/catalog.api.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/application/catalog.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CatalogApi.recommendations",
+        "declaredIn": "domains/catalog/infrastructure/catalog.api.ts",
+        "owner": "catalog",
+        "contract": false,
+        "files": [
+          "domains/catalog/application/catalog.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartFacade.lines",
+        "declaredIn": "domains/orders/application/cart.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/orders.facade.ts",
+          "domains/orders/presentation/cart.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartFacade.count",
+        "declaredIn": "domains/orders/application/cart.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/widgets/cart-badge.widget.ts",
+          "domains/orders/presentation/cart.component.ts",
+          "domains/orders/presentation/checkout.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartFacade.total",
+        "declaredIn": "domains/orders/application/cart.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/orders.facade.ts",
+          "domains/orders/presentation/cart.component.ts",
+          "domains/orders/presentation/checkout.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartFacade.add",
+        "declaredIn": "domains/orders/application/cart.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/widgets/add-to-cart.widget.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartFacade.remove",
+        "declaredIn": "domains/orders/application/cart.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/cart.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartFacade.clear",
+        "declaredIn": "domains/orders/application/cart.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/orders.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersFacade.getOrder",
+        "declaredIn": "domains/orders/application/orders.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersFacade.getOrdersOf",
+        "declaredIn": "domains/orders/application/orders.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/widgets/order-summary.widget.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersFacade.getMyOrders",
+        "declaredIn": "domains/orders/application/orders.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/order-history.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersFacade.getTotalSpent",
+        "declaredIn": "domains/orders/application/orders.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/widgets/customer-total.widget.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersFacade.hasPurchased",
+        "declaredIn": "domains/orders/application/orders.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/widgets/purchase-note.widget.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersFacade.getContact",
+        "declaredIn": "domains/orders/application/orders.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersFacade.getMyContact",
+        "declaredIn": "domains/orders/application/orders.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/checkout.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersFacade.placeOrder",
+        "declaredIn": "domains/orders/application/orders.facade.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/checkout.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartLine.productId",
+        "declaredIn": "domains/orders/domain/cart.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/cart.facade.ts",
+          "domains/orders/domain/order.model.ts",
+          "domains/orders/application/orders.facade.ts",
+          "domains/orders/presentation/cart.component.ts",
+          "domains/orders/presentation/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartLine.name",
+        "declaredIn": "domains/orders/domain/cart.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/cart.facade.ts",
+          "domains/orders/application/orders.facade.ts",
+          "domains/orders/presentation/cart.component.ts",
+          "domains/orders/presentation/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartLine.price",
+        "declaredIn": "domains/orders/domain/cart.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/cart.facade.ts",
+          "domains/orders/presentation/cart.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "CartLine.quantity",
+        "declaredIn": "domains/orders/domain/cart.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/cart.facade.ts",
+          "domains/orders/presentation/cart.component.ts",
+          "domains/orders/presentation/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "addToCart",
+        "declaredIn": "domains/orders/domain/cart.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/cart.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "cartCount",
+        "declaredIn": "domains/orders/domain/cart.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/cart.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "cartTotal",
+        "declaredIn": "domains/orders/domain/cart.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/cart.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "findUnavailable",
+        "declaredIn": "domains/orders/domain/cart.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/orders.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Order.id",
+        "declaredIn": "domains/orders/domain/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/orders.facade.ts",
+          "domains/orders/presentation/checkout.component.ts",
+          "domains/orders/presentation/widgets/order-summary.widget.ts",
+          "domains/orders/presentation/order-details.component.ts",
+          "domains/orders/presentation/order-history.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Order.userId",
+        "declaredIn": "domains/orders/domain/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Order.items",
+        "declaredIn": "domains/orders/domain/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/order-details.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Order.total",
+        "declaredIn": "domains/orders/domain/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/widgets/order-summary.widget.ts",
+          "domains/orders/presentation/order-details.component.ts",
+          "domains/orders/presentation/order-history.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Order.status",
+        "declaredIn": "domains/orders/domain/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/presentation/widgets/order-summary.widget.ts",
+          "domains/orders/presentation/order-history.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Order.createdAt",
+        "declaredIn": "domains/orders/domain/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [],
+        "foreign": []
+      },
+      {
+        "member": "totalSpent",
+        "declaredIn": "domains/orders/domain/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/orders.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "containsProduct",
+        "declaredIn": "domains/orders/domain/order.model.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/orders.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersApi.listFor",
+        "declaredIn": "domains/orders/infrastructure/orders.api.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/orders.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersApi.get",
+        "declaredIn": "domains/orders/infrastructure/orders.api.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/orders.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "OrdersApi.create",
+        "declaredIn": "domains/orders/infrastructure/orders.api.ts",
+        "owner": "orders",
+        "contract": false,
+        "files": [
+          "domains/orders/application/orders.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "UsersFacade.getCustomer",
+        "declaredIn": "domains/users/application/users.facade.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "domains/users/presentation/profile.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "UsersFacade.getCustomers",
+        "declaredIn": "domains/users/application/users.facade.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "domains/users/presentation/user-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "UsersFacade.getContact",
+        "declaredIn": "domains/users/application/users.facade.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "shell/composition.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "UsersFacade.updateProfile",
+        "declaredIn": "domains/users/application/users.facade.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "domains/users/presentation/profile.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Customer.id",
+        "declaredIn": "domains/users/domain/customer.model.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "domains/users/application/users.facade.ts",
+          "domains/users/presentation/user-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Customer.name",
+        "declaredIn": "domains/users/domain/customer.model.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "domains/users/application/users.facade.ts",
+          "domains/users/presentation/profile.component.ts",
+          "domains/users/presentation/user-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Customer.email",
+        "declaredIn": "domains/users/domain/customer.model.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "domains/users/presentation/user-list.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "Customer.address",
+        "declaredIn": "domains/users/domain/customer.model.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "domains/users/application/users.facade.ts",
+          "domains/users/presentation/profile.component.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "UsersApi.get",
+        "declaredIn": "domains/users/infrastructure/users.api.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "domains/users/application/users.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "UsersApi.list",
+        "declaredIn": "domains/users/infrastructure/users.api.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "domains/users/application/users.facade.ts"
+        ],
+        "foreign": []
+      },
+      {
+        "member": "UsersApi.update",
+        "declaredIn": "domains/users/infrastructure/users.api.ts",
+        "owner": "users",
+        "contract": false,
+        "files": [
+          "domains/users/application/users.facade.ts"
+        ],
+        "foreign": []
+      }
+    ]
+  }
+}

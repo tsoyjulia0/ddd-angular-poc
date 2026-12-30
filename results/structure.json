@@ -1,0 +1,185 @@
+{
+  "layered": {
+    "files": 32,
+    "loc": 651,
+    "filesByOwner": {
+      "auth": 7,
+      "users": 4,
+      "catalog": 5,
+      "orders": 8,
+      "contracts": 0,
+      "shared": 4,
+      "shell": 4
+    },
+    "edges": 81,
+    "crossDomainDependencies": 22,
+    "crossDomainPerBusinessFile": 0.9166666666666666,
+    "crossDomainByTarget": {
+      "services": 14,
+      "models": 7
+    },
+    "crossDomainPairs": [
+      "auth>orders",
+      "auth>users",
+      "catalog>orders",
+      "catalog>users",
+      "orders>catalog",
+      "orders>users",
+      "users>catalog",
+      "users>orders"
+    ],
+    "domainsInCycles": 3,
+    "contractDependencies": 0,
+    "contractBySource": {
+      "auth": 0,
+      "users": 0,
+      "catalog": 0,
+      "orders": 0
+    },
+    "contractPairs": [],
+    "sharedServices": [
+      "core/services/cart.service.ts",
+      "core/services/notification.service.ts",
+      "core/services/order.service.ts",
+      "core/services/product.service.ts",
+      "core/services/user.service.ts"
+    ],
+    "propagationCost": 0.2607421875,
+    "extraction": {
+      "auth": {
+        "ownFiles": 7,
+        "ownLoc": 122,
+        "foreignFiles": 5,
+        "foreignLoc": 64,
+        "foreignDomains": 3
+      },
+      "users": {
+        "ownFiles": 4,
+        "ownLoc": 105,
+        "foreignFiles": 7,
+        "foreignLoc": 140,
+        "foreignDomains": 2
+      },
+      "catalog": {
+        "ownFiles": 5,
+        "ownLoc": 119,
+        "foreignFiles": 6,
+        "foreignLoc": 119,
+        "foreignDomains": 2
+      },
+      "orders": {
+        "ownFiles": 8,
+        "ownLoc": 208,
+        "foreignFiles": 4,
+        "foreignLoc": 51,
+        "foreignDomains": 2
+      }
+    },
+    "isolatedDomains": 0,
+    "crossEdges": [
+      "core/models/auth.model.ts -> core/models/user.model.ts",
+      "core/models/cart.model.ts -> core/models/product.model.ts",
+      "core/models/order.model.ts -> core/models/user.model.ts",
+      "core/services/auth.service.ts -> core/services/cart.service.ts",
+      "core/services/auth.service.ts -> core/services/user.service.ts",
+      "core/services/cart.service.ts -> core/models/product.model.ts",
+      "core/services/order.service.ts -> core/services/product.service.ts",
+      "core/services/order.service.ts -> core/services/user.service.ts",
+      "features/components/checkout/checkout.component.ts -> core/services/user.service.ts",
+      "features/components/order-details/order-details.component.ts -> core/models/user.model.ts",
+      "features/components/order-details/order-details.component.ts -> core/services/user.service.ts",
+      "features/components/order-history/order-history.component.ts -> core/services/user.service.ts",
+      "features/components/product-details/product-details.component.ts -> core/services/cart.service.ts",
+      "features/components/product-details/product-details.component.ts -> core/services/order.service.ts",
+      "features/components/product-details/product-details.component.ts -> core/services/user.service.ts",
+      "features/components/user-list/user-list.component.ts -> core/services/order.service.ts",
+      "features/components/user-profile/user-profile.component.ts -> core/models/order.model.ts",
+      "features/components/user-profile/user-profile.component.ts -> core/models/product.model.ts",
+      "features/components/user-profile/user-profile.component.ts -> core/services/order.service.ts",
+      "features/components/user-profile/user-profile.component.ts -> core/services/product.service.ts",
+      "features/components/user-profile/user-profile.component.ts -> shared/ui/product-card.component.ts",
+      "shared/ui/product-card.component.ts -> core/services/cart.service.ts"
+    ]
+  },
+  "ddd": {
+    "files": 55,
+    "loc": 998,
+    "filesByOwner": {
+      "auth": 7,
+      "users": 7,
+      "catalog": 9,
+      "orders": 16,
+      "contracts": 5,
+      "shared": 4,
+      "shell": 7
+    },
+    "edges": 119,
+    "crossDomainDependencies": 0,
+    "crossDomainPerBusinessFile": 0,
+    "crossDomainByTarget": {
+      "services": 0,
+      "models": 0
+    },
+    "crossDomainPairs": [],
+    "domainsInCycles": 0,
+    "contractDependencies": 17,
+    "contractBySource": {
+      "auth": 2,
+      "users": 3,
+      "catalog": 4,
+      "orders": 8
+    },
+    "contractPairs": [
+      "auth>contracts/domain-events.ts",
+      "auth>contracts/session.contract.ts",
+      "catalog>contracts/domain-events.ts",
+      "catalog>contracts/product-availability.contract.ts",
+      "catalog>contracts/widget.contract.ts",
+      "orders>contracts/customer-directory.contract.ts",
+      "orders>contracts/domain-events.ts",
+      "orders>contracts/product-availability.contract.ts",
+      "orders>contracts/session.contract.ts",
+      "orders>contracts/widget.contract.ts",
+      "users>contracts/customer-directory.contract.ts",
+      "users>contracts/domain-events.ts",
+      "users>contracts/session.contract.ts"
+    ],
+    "sharedServices": [
+      "contracts/domain-events.ts",
+      "shared/notification.service.ts"
+    ],
+    "propagationCost": 0.17950413223140496,
+    "extraction": {
+      "auth": {
+        "ownFiles": 7,
+        "ownLoc": 140,
+        "foreignFiles": 0,
+        "foreignLoc": 0,
+        "foreignDomains": 0
+      },
+      "users": {
+        "ownFiles": 7,
+        "ownLoc": 118,
+        "foreignFiles": 0,
+        "foreignLoc": 0,
+        "foreignDomains": 0
+      },
+      "catalog": {
+        "ownFiles": 9,
+        "ownLoc": 176,
+        "foreignFiles": 0,
+        "foreignLoc": 0,
+        "foreignDomains": 0
+      },
+      "orders": {
+        "ownFiles": 16,
+        "ownLoc": 333,
+        "foreignFiles": 0,
+        "foreignLoc": 0,
+        "foreignDomains": 0
+      }
+    },
+    "isolatedDomains": 4,
+    "crossEdges": []
+  }
+}

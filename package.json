@@ -1,0 +1,37 @@
+{
+  "name": "ddd-angular-poc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proof of concept: DDD bounded contexts as a preparation step for Angular microfrontends",
+  "scripts": {
+    "workspace": "node federation/make-workspace.mjs",
+    "start:layered": "ng serve layered --port 4200",
+    "start:ddd": "ng serve ddd --port 4201",
+    "start:mfe": "node e2e/server.mjs dist/ddd-mfe 4300",
+    "build": "node federation/build-all.mjs",
+    "check": "node analysis/check-boundaries.mjs",
+    "e2e": "node e2e/run.mjs",
+    "metrics": "node analysis/structure.mjs > /dev/null && node analysis/change-impact.mjs && node analysis/deployables.mjs",
+    "experiment": "npm run build && npm run check && npm run e2e && npm run metrics && npm run release",
+    "release": "node e2e/independent-release.mjs"
+  },
+  "dependencies": {
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@angular/router": "^22.3.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.6.0"
+  },
+  "devDependencies": {
+    "@angular-builders/custom-webpack": "^22.0.1",
+    "@angular-devkit/build-angular": "^22.3.0",
+    "@angular/cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.0",
+    "node": "^24.24.0",
+    "playwright-core": "^1.55.0",
+    "typescript": "~6.0.0"
+  }
+}

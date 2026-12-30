@@ -1,0 +1,461 @@
+{
+  "split": {
+    "files": 26,
+    "meanUnitsPerFile": 1.8846153846153846,
+    "meanUnitsPerBusinessFile": 1.894736842105263,
+    "maxUnitsPerBusinessFile": 5,
+    "businessFilesInSeveralUnits": 7,
+    "businessFiles": 19,
+    "independentlyReleasable": 10,
+    "foreignBusinessFilesPerRemote": {
+      "auth": 2,
+      "users": 7,
+      "catalog": 3,
+      "orders": 4
+    },
+    "duplicatedBytes": 30350,
+    "placement": {
+      "app.component.ts": [
+        "shell"
+      ],
+      "app.config.ts": [
+        "shell"
+      ],
+      "app.routes.ts": [
+        "shell"
+      ],
+      "core/guards/admin.guard.ts": [
+        "users"
+      ],
+      "core/guards/auth.guard.ts": [
+        "users",
+        "orders"
+      ],
+      "core/interceptors/auth.interceptor.ts": [
+        "shell"
+      ],
+      "core/services/auth.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "orders"
+      ],
+      "core/services/cart.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "core/services/notification.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "core/services/order.service.ts": [
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "core/services/product.service.ts": [
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "core/services/user.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "features/components/cart/cart.component.ts": [
+        "orders"
+      ],
+      "features/components/checkout/checkout.component.ts": [
+        "orders"
+      ],
+      "features/components/login/login.component.ts": [
+        "auth"
+      ],
+      "features/components/order-details/order-details.component.ts": [
+        "orders"
+      ],
+      "features/components/order-history/order-history.component.ts": [
+        "orders"
+      ],
+      "features/components/product-details/product-details.component.ts": [
+        "catalog"
+      ],
+      "features/components/product-list/product-list.component.ts": [
+        "catalog"
+      ],
+      "features/components/register/register.component.ts": [
+        "auth"
+      ],
+      "features/components/user-list/user-list.component.ts": [
+        "users"
+      ],
+      "features/components/user-profile/user-profile.component.ts": [
+        "users"
+      ],
+      "shared/pipes/money.pipe.ts": [
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "shared/ui/header.component.ts": [
+        "shell"
+      ],
+      "shared/ui/notification-toast.component.ts": [
+        "shell"
+      ],
+      "shared/ui/product-card.component.ts": [
+        "users",
+        "catalog"
+      ]
+    }
+  },
+  "splitcore": {
+    "files": 26,
+    "meanUnitsPerFile": 2.076923076923077,
+    "meanUnitsPerBusinessFile": 2.1578947368421053,
+    "maxUnitsPerBusinessFile": 5,
+    "businessFilesInSeveralUnits": 7,
+    "businessFiles": 19,
+    "independentlyReleasable": 10,
+    "foreignBusinessFilesPerRemote": {
+      "auth": 4,
+      "users": 7,
+      "catalog": 4,
+      "orders": 4
+    },
+    "duplicatedBytes": 26073,
+    "placement": {
+      "app.component.ts": [
+        "shell"
+      ],
+      "app.config.ts": [
+        "shell"
+      ],
+      "app.routes.ts": [
+        "shell"
+      ],
+      "core/guards/admin.guard.ts": [
+        "users"
+      ],
+      "core/guards/auth.guard.ts": [
+        "users",
+        "orders"
+      ],
+      "core/interceptors/auth.interceptor.ts": [
+        "shell"
+      ],
+      "core/services/auth.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "core/services/cart.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "core/services/notification.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "core/services/order.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "core/services/product.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "core/services/user.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "features/components/cart/cart.component.ts": [
+        "orders"
+      ],
+      "features/components/checkout/checkout.component.ts": [
+        "orders"
+      ],
+      "features/components/login/login.component.ts": [
+        "auth"
+      ],
+      "features/components/order-details/order-details.component.ts": [
+        "orders"
+      ],
+      "features/components/order-history/order-history.component.ts": [
+        "orders"
+      ],
+      "features/components/product-details/product-details.component.ts": [
+        "catalog"
+      ],
+      "features/components/product-list/product-list.component.ts": [
+        "catalog"
+      ],
+      "features/components/register/register.component.ts": [
+        "auth"
+      ],
+      "features/components/user-list/user-list.component.ts": [
+        "users"
+      ],
+      "features/components/user-profile/user-profile.component.ts": [
+        "users"
+      ],
+      "shared/pipes/money.pipe.ts": [
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "shared/ui/header.component.ts": [
+        "shell"
+      ],
+      "shared/ui/notification-toast.component.ts": [
+        "shell"
+      ],
+      "shared/ui/product-card.component.ts": [
+        "users",
+        "catalog"
+      ]
+    }
+  },
+  "ddd": {
+    "files": 54,
+    "meanUnitsPerFile": 1.6666666666666667,
+    "meanUnitsPerBusinessFile": 1,
+    "maxUnitsPerBusinessFile": 1,
+    "businessFilesInSeveralUnits": 0,
+    "businessFiles": 38,
+    "independentlyReleasable": 38,
+    "foreignBusinessFilesPerRemote": {
+      "auth": 0,
+      "users": 0,
+      "catalog": 0,
+      "orders": 0
+    },
+    "duplicatedBytes": 19864,
+    "placement": {
+      "contracts/customer-directory.contract.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "contracts/domain-events.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "contracts/product-availability.contract.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "contracts/session.contract.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "contracts/widget.contract.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "domains/auth/application/auth.facade.ts": [
+        "auth"
+      ],
+      "domains/auth/auth.routes.ts": [
+        "auth"
+      ],
+      "domains/auth/domain/session.model.ts": [
+        "auth"
+      ],
+      "domains/auth/infrastructure/auth.api.ts": [
+        "auth"
+      ],
+      "domains/auth/presentation/login.component.ts": [
+        "auth"
+      ],
+      "domains/auth/presentation/register.component.ts": [
+        "auth"
+      ],
+      "domains/auth/public-api.ts": [
+        "auth"
+      ],
+      "domains/catalog/application/catalog.facade.ts": [
+        "catalog"
+      ],
+      "domains/catalog/catalog.routes.ts": [
+        "catalog"
+      ],
+      "domains/catalog/domain/product.model.ts": [
+        "catalog"
+      ],
+      "domains/catalog/infrastructure/catalog.api.ts": [
+        "catalog"
+      ],
+      "domains/catalog/presentation/product-card.component.ts": [
+        "catalog"
+      ],
+      "domains/catalog/presentation/product-details.component.ts": [
+        "catalog"
+      ],
+      "domains/catalog/presentation/product-list.component.ts": [
+        "catalog"
+      ],
+      "domains/catalog/presentation/recommendations.widget.ts": [
+        "catalog"
+      ],
+      "domains/catalog/public-api.ts": [
+        "catalog"
+      ],
+      "domains/orders/application/cart.facade.ts": [
+        "orders"
+      ],
+      "domains/orders/application/orders.facade.ts": [
+        "orders"
+      ],
+      "domains/orders/domain/cart.ts": [
+        "orders"
+      ],
+      "domains/orders/domain/order.model.ts": [
+        "orders"
+      ],
+      "domains/orders/infrastructure/orders.api.ts": [
+        "orders"
+      ],
+      "domains/orders/orders.routes.ts": [
+        "orders"
+      ],
+      "domains/orders/presentation/cart.component.ts": [
+        "orders"
+      ],
+      "domains/orders/presentation/checkout.component.ts": [
+        "orders"
+      ],
+      "domains/orders/presentation/order-details.component.ts": [
+        "orders"
+      ],
+      "domains/orders/presentation/order-history.component.ts": [
+        "orders"
+      ],
+      "domains/orders/presentation/widgets/add-to-cart.widget.ts": [
+        "orders"
+      ],
+      "domains/orders/presentation/widgets/cart-badge.widget.ts": [
+        "orders"
+      ],
+      "domains/orders/presentation/widgets/customer-total.widget.ts": [
+        "orders"
+      ],
+      "domains/orders/presentation/widgets/order-summary.widget.ts": [
+        "orders"
+      ],
+      "domains/orders/presentation/widgets/purchase-note.widget.ts": [
+        "orders"
+      ],
+      "domains/orders/public-api.ts": [
+        "orders"
+      ],
+      "domains/users/application/users.facade.ts": [
+        "users"
+      ],
+      "domains/users/infrastructure/users.api.ts": [
+        "users"
+      ],
+      "domains/users/presentation/profile.component.ts": [
+        "users"
+      ],
+      "domains/users/presentation/user-list.component.ts": [
+        "users"
+      ],
+      "domains/users/public-api.ts": [
+        "users"
+      ],
+      "domains/users/users.routes.ts": [
+        "users"
+      ],
+      "shared/money.pipe.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "shared/notification.service.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "shared/session.guards.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "shared/widget-slot.component.ts": [
+        "shell",
+        "auth",
+        "users",
+        "catalog",
+        "orders"
+      ],
+      "shell/app.component.ts": [
+        "shell"
+      ],
+      "shell/app.config.ts": [
+        "shell"
+      ],
+      "shell/app.routes.ts": [
+        "shell"
+      ],
+      "shell/composition.ts": [
+        "shell"
+      ],
+      "shell/domain-loaders.ts": [
+        "shell"
+      ],
+      "shell/header.component.ts": [
+        "shell"
+      ],
+      "shell/session.interceptor.ts": [
+        "shell"
+      ]
+    }
+  }
+}

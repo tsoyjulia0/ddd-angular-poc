@@ -1,0 +1,1 @@
+{ "extends": "../../tsconfig.json", "files": ["src/main.federated.ts", "src/app/app.routes.remote.ts", "../../federation/remote-main.ts"], "include": ["src/app/remotes/*.ts"] }

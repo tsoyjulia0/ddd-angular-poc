@@ -1,0 +1,118 @@
+{
+  "splitcore": [
+    {
+      "domain": "auth",
+      "change": "greeting after login",
+      "seenOn": "auth",
+      "visibleAfterOwnRemote": false,
+      "visibleAfterAllUnits": true
+    },
+    {
+      "domain": "auth",
+      "change": "page opened after logout",
+      "seenOn": "shell",
+      "visibleAfterOwnRemote": false,
+      "visibleAfterAllUnits": true
+    },
+    {
+      "domain": "users",
+      "change": "name normalised on save",
+      "seenOn": "users",
+      "visibleAfterOwnRemote": false,
+      "visibleAfterAllUnits": true
+    },
+    {
+      "domain": "users",
+      "change": "customer name format",
+      "seenOn": "orders",
+      "visibleAfterOwnRemote": false,
+      "visibleAfterAllUnits": true
+    },
+    {
+      "domain": "catalog",
+      "change": "price limit in the list",
+      "seenOn": "catalog",
+      "visibleAfterOwnRemote": true,
+      "visibleAfterAllUnits": null
+    },
+    {
+      "domain": "catalog",
+      "change": "number of recommendations",
+      "seenOn": "users",
+      "visibleAfterOwnRemote": true,
+      "visibleAfterAllUnits": null
+    },
+    {
+      "domain": "orders",
+      "change": "order confirmation text",
+      "seenOn": "orders",
+      "visibleAfterOwnRemote": false,
+      "visibleAfterAllUnits": true
+    },
+    {
+      "domain": "orders",
+      "change": "service fee in total spent",
+      "seenOn": "users",
+      "visibleAfterOwnRemote": false,
+      "visibleAfterAllUnits": true
+    }
+  ],
+  "ddd": [
+    {
+      "domain": "auth",
+      "change": "greeting after login",
+      "seenOn": "auth",
+      "visibleAfterOwnRemote": true,
+      "visibleAfterAllUnits": null
+    },
+    {
+      "domain": "auth",
+      "change": "page opened after logout",
+      "seenOn": "shell",
+      "visibleAfterOwnRemote": true,
+      "visibleAfterAllUnits": null
+    },
+    {
+      "domain": "users",
+      "change": "name normalised on save",
+      "seenOn": "users",
+      "visibleAfterOwnRemote": true,
+      "visibleAfterAllUnits": null
+    },
+    {
+      "domain": "users",
+      "change": "customer name format",
+      "seenOn": "orders",
+      "visibleAfterOwnRemote": true,
+      "visibleAfterAllUnits": null
+    },
+    {
+      "domain": "catalog",
+      "change": "price limit in the list",
+      "seenOn": "catalog",
+      "visibleAfterOwnRemote": true,
+      "visibleAfterAllUnits": null
+    },
+    {
+      "domain": "catalog",
+      "change": "number of recommendations",
+      "seenOn": "users",
+      "visibleAfterOwnRemote": true,
+      "visibleAfterAllUnits": null
+    },
+    {
+      "domain": "orders",
+      "change": "order confirmation text",
+      "seenOn": "orders",
+      "visibleAfterOwnRemote": true,
+      "visibleAfterAllUnits": null
+    },
+    {
+      "domain": "orders",
+      "change": "service fee in total spent",
+      "seenOn": "users",
+      "visibleAfterOwnRemote": true,
+      "visibleAfterAllUnits": null
+    }
+  ]
+}

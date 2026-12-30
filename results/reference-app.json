@@ -1,0 +1,130 @@
+{
+  "files": 72,
+  "loc": 5099,
+  "filesByOwner": {
+    "identity": 13,
+    "company": 10,
+    "vacancy": 8,
+    "candidate": 5,
+    "assessment": 9,
+    "messaging": 4,
+    "campus": 9,
+    "contracts": 0,
+    "shared": 4,
+    "shell": 10
+  },
+  "edges": 135,
+  "crossDomainDependencies": 17,
+  "crossDomainPerBusinessFile": 0.29310344827586204,
+  "crossDomainByTarget": {
+    "services": 16,
+    "models": 1
+  },
+  "crossDomainPairs": [
+    "campus>company",
+    "campus>identity",
+    "candidate>assessment",
+    "candidate>identity",
+    "company>assessment",
+    "company>identity",
+    "company>messaging",
+    "company>vacancy",
+    "vacancy>candidate",
+    "vacancy>company",
+    "vacancy>messaging"
+  ],
+  "domainsInCycles": 2,
+  "contractDependencies": 0,
+  "contractBySource": {
+    "identity": 0,
+    "company": 0,
+    "vacancy": 0,
+    "candidate": 0,
+    "assessment": 0,
+    "messaging": 0,
+    "campus": 0
+  },
+  "contractPairs": [],
+  "sharedServices": [
+    "core/services/apply.service.ts",
+    "core/services/chat.service.ts",
+    "core/services/company.service.ts",
+    "core/services/notification.service.ts",
+    "core/services/resume.service.ts",
+    "core/services/tests.service.ts",
+    "core/services/user.service.ts",
+    "core/services/vacancy.service.ts"
+  ],
+  "propagationCost": 0.06500771604938271,
+  "extraction": {
+    "identity": {
+      "ownFiles": 13,
+      "ownLoc": 625,
+      "foreignFiles": 0,
+      "foreignLoc": 0,
+      "foreignDomains": 0
+    },
+    "company": {
+      "ownFiles": 10,
+      "ownLoc": 854,
+      "foreignFiles": 7,
+      "foreignLoc": 525,
+      "foreignDomains": 4
+    },
+    "vacancy": {
+      "ownFiles": 8,
+      "ownLoc": 686,
+      "foreignFiles": 5,
+      "foreignLoc": 312,
+      "foreignDomains": 3
+    },
+    "candidate": {
+      "ownFiles": 5,
+      "ownLoc": 545,
+      "foreignFiles": 3,
+      "foreignLoc": 294,
+      "foreignDomains": 2
+    },
+    "assessment": {
+      "ownFiles": 9,
+      "ownLoc": 632,
+      "foreignFiles": 0,
+      "foreignLoc": 0,
+      "foreignDomains": 0
+    },
+    "messaging": {
+      "ownFiles": 4,
+      "ownLoc": 415,
+      "foreignFiles": 0,
+      "foreignLoc": 0,
+      "foreignDomains": 0
+    },
+    "campus": {
+      "ownFiles": 9,
+      "ownLoc": 514,
+      "foreignFiles": 3,
+      "foreignLoc": 269,
+      "foreignDomains": 2
+    }
+  },
+  "isolatedDomains": 3,
+  "crossEdges": [
+    "core/models/vacancy.model.ts -> core/models/company.model.ts",
+    "features/components/company/company-details/company-details.component.ts -> core/services/chat.service.ts",
+    "features/components/company/company-details/company-details.component.ts -> core/services/user.service.ts",
+    "features/components/company/company-info/company-info.component.ts -> core/services/apply.service.ts",
+    "features/components/company/company-info/company-info.component.ts -> core/services/chat.service.ts",
+    "features/components/company/company-info/company-info.component.ts -> core/services/tests.service.ts",
+    "features/components/company/company-info/company-info.component.ts -> core/services/vacancy.service.ts",
+    "features/components/company/company-list/company-list.component.ts -> core/services/chat.service.ts",
+    "features/components/home/university-home/university-home.component.ts -> core/services/company.service.ts",
+    "features/components/profile/company-profile/company-profile.component.ts -> core/services/user.service.ts",
+    "features/components/profile/university-profile/university-profile.component.ts -> core/services/user.service.ts",
+    "features/components/profile/user-profile/user-profile.component.ts -> core/services/tests.service.ts",
+    "features/components/profile/user-profile/user-profile.component.ts -> core/services/user.service.ts",
+    "features/components/vacancy/vacancy-details/vacancy-details.component.ts -> core/services/chat.service.ts",
+    "features/components/vacancy/vacancy-details/vacancy-details.component.ts -> core/services/company.service.ts",
+    "features/components/vacancy/vacancy-details/vacancy-details.component.ts -> core/services/resume.service.ts",
+    "features/components/vacancy/vacancy-details/vacancy-details.component.ts -> core/services/review.service.ts"
+  ]
+}

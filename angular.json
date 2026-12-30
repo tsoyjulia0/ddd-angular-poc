@@ -1,0 +1,528 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": {
+    "analytics": false
+  },
+  "projects": {
+    "layered": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [
+              "mock-api/styles.css"
+            ],
+            "main": "apps/layered/src/main.ts",
+            "tsConfig": "apps/layered/tsconfig.app.json",
+            "outputPath": "dist/layered",
+            "statsJson": true,
+            "outputHashing": "none"
+          },
+          "configurations": {
+            "development": {
+              "optimization": false,
+              "buildOptimizer": false,
+              "aot": true,
+              "sourceMap": true,
+              "namedChunks": true,
+              "statsJson": false
+            }
+          }
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "buildTarget": "layered:build:development"
+          }
+        }
+      }
+    },
+    "ddd": {
+      "projectType": "application",
+      "root": "apps/ddd",
+      "sourceRoot": "apps/ddd/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:browser",
+          "options": {
+            "index": "apps/ddd/src/index.html",
+            "polyfills": [],
+            "styles": [
+              "mock-api/styles.css"
+            ],
+            "main": "apps/ddd/src/main.ts",
+            "tsConfig": "apps/ddd/tsconfig.app.json",
+            "outputPath": "dist/ddd",
+            "statsJson": true,
+            "outputHashing": "none"
+          },
+          "configurations": {
+            "development": {
+              "optimization": false,
+              "buildOptimizer": false,
+              "aot": true,
+              "sourceMap": true,
+              "namedChunks": true,
+              "statsJson": false
+            }
+          }
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "buildTarget": "ddd:build:development"
+          }
+        }
+      }
+    },
+    "ddd-shell": {
+      "projectType": "application",
+      "root": "apps/ddd",
+      "sourceRoot": "apps/ddd/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/ddd/src/index.html",
+            "polyfills": [],
+            "styles": [
+              "mock-api/styles.css"
+            ],
+            "main": "apps/ddd/src/main.federated.ts",
+            "tsConfig": "apps/ddd/tsconfig.federated.json",
+            "outputPath": "dist/ddd-mfe",
+            "deleteOutputPath": true,
+            "fileReplacements": [
+              {
+                "replace": "apps/ddd/src/app/shell/domain-loaders.ts",
+                "with": "apps/ddd/src/app/shell/domain-loaders.remote.ts"
+              }
+            ],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "ddd-auth": {
+      "projectType": "application",
+      "root": "apps/ddd",
+      "sourceRoot": "apps/ddd/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/ddd/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/ddd/tsconfig.federated.json",
+            "outputPath": "dist/ddd-mfe/remotes/auth",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "ddd-users": {
+      "projectType": "application",
+      "root": "apps/ddd",
+      "sourceRoot": "apps/ddd/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/ddd/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/ddd/tsconfig.federated.json",
+            "outputPath": "dist/ddd-mfe/remotes/users",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "ddd-catalog": {
+      "projectType": "application",
+      "root": "apps/ddd",
+      "sourceRoot": "apps/ddd/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/ddd/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/ddd/tsconfig.federated.json",
+            "outputPath": "dist/ddd-mfe/remotes/catalog",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "ddd-orders": {
+      "projectType": "application",
+      "root": "apps/ddd",
+      "sourceRoot": "apps/ddd/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/ddd/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/ddd/tsconfig.federated.json",
+            "outputPath": "dist/ddd-mfe/remotes/orders",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "split-shell": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [
+              "mock-api/styles.css"
+            ],
+            "main": "apps/layered/src/main.federated.ts",
+            "tsConfig": "apps/layered/tsconfig.federated.json",
+            "outputPath": "dist/split-mfe",
+            "deleteOutputPath": true,
+            "fileReplacements": [
+              {
+                "replace": "apps/layered/src/app/app.routes.ts",
+                "with": "apps/layered/src/app/app.routes.remote.ts"
+              }
+            ],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "split-auth": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/layered/tsconfig.federated.json",
+            "outputPath": "dist/split-mfe/remotes/auth",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "split-users": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/layered/tsconfig.federated.json",
+            "outputPath": "dist/split-mfe/remotes/users",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "split-catalog": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/layered/tsconfig.federated.json",
+            "outputPath": "dist/split-mfe/remotes/catalog",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "split-orders": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/layered/tsconfig.federated.json",
+            "outputPath": "dist/split-mfe/remotes/orders",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "splitcore-shell": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [
+              "mock-api/styles.css"
+            ],
+            "main": "apps/layered/src/main.federated.ts",
+            "tsConfig": "apps/layered/tsconfig.federated.json",
+            "outputPath": "dist/splitcore-mfe",
+            "deleteOutputPath": true,
+            "fileReplacements": [
+              {
+                "replace": "apps/layered/src/app/app.routes.ts",
+                "with": "apps/layered/src/app/app.routes.remote.ts"
+              }
+            ],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "splitcore-auth": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/layered/tsconfig.federated.json",
+            "outputPath": "dist/splitcore-mfe/remotes/auth",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "splitcore-users": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/layered/tsconfig.federated.json",
+            "outputPath": "dist/splitcore-mfe/remotes/users",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "splitcore-catalog": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/layered/tsconfig.federated.json",
+            "outputPath": "dist/splitcore-mfe/remotes/catalog",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    },
+    "splitcore-orders": {
+      "projectType": "application",
+      "root": "apps/layered",
+      "sourceRoot": "apps/layered/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-builders/custom-webpack:browser",
+          "options": {
+            "index": "apps/layered/src/index.html",
+            "polyfills": [],
+            "styles": [],
+            "main": "federation/remote-main.ts",
+            "tsConfig": "apps/layered/tsconfig.federated.json",
+            "outputPath": "dist/splitcore-mfe/remotes/orders",
+            "deleteOutputPath": false,
+            "fileReplacements": [],
+            "customWebpackConfig": {
+              "path": "federation/webpack.config.js"
+            },
+            "statsJson": true,
+            "outputHashing": "none",
+            "commonChunk": false,
+            "extractLicenses": false
+          }
+        }
+      }
+    }
+  }
+}

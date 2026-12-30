@@ -1,0 +1,402 @@
+{
+  "layered": {
+    "passed": 23,
+    "total": 23,
+    "failed": [],
+    "firstLoad": {
+      "requests": 5,
+      "bytes": 453121,
+      "gzip": 144759
+    },
+    "writes": {
+      "catalog: lists all products": [],
+      "catalog: filters by text": [],
+      "catalog: filters by category": [],
+      "catalog: opens product details": [],
+      "cart: badge follows additions from the list": [],
+      "cart: addition from details shows a notification": [],
+      "cart: shows lines and total": [],
+      "cart: removes a line": [],
+      "auth: login updates the header": [
+        "POST /api/login"
+      ],
+      "auth: rejects wrong password": [
+        "POST /api/login"
+      ],
+      "auth: registration opens the profile": [
+        "POST /api/register"
+      ],
+      "auth: guard redirects anonymous users": [],
+      "auth: logout clears the session and the cart": [
+        "POST /api/login"
+      ],
+      "users: profile shows orders and recommendations": [
+        "POST /api/login"
+      ],
+      "users: renaming updates the header": [
+        "POST /api/login",
+        "PUT /api/users/1"
+      ],
+      "users: recommendation can be added to the cart": [
+        "POST /api/login"
+      ],
+      "users: administrator sees spending per user": [
+        "POST /api/login"
+      ],
+      "orders: checkout places an order": [
+        "POST /api/login",
+        "POST /api/orders"
+      ],
+      "orders: order reduces stock in the catalog": [
+        "POST /api/login",
+        "POST /api/orders"
+      ],
+      "orders: insufficient stock is reported": [
+        "POST /api/login"
+      ],
+      "orders: history lists orders": [
+        "POST /api/login"
+      ],
+      "orders: earlier purchase is shown in the catalog": [
+        "POST /api/login"
+      ],
+      "orders: new address is offered at checkout": [
+        "POST /api/login",
+        "PUT /api/users/1"
+      ]
+    }
+  },
+  "ddd": {
+    "passed": 23,
+    "total": 23,
+    "failed": [],
+    "firstLoad": {
+      "requests": 7,
+      "bytes": 472893,
+      "gzip": 150686
+    },
+    "writes": {
+      "catalog: lists all products": [],
+      "catalog: filters by text": [],
+      "catalog: filters by category": [],
+      "catalog: opens product details": [],
+      "cart: badge follows additions from the list": [],
+      "cart: addition from details shows a notification": [],
+      "cart: shows lines and total": [],
+      "cart: removes a line": [],
+      "auth: login updates the header": [
+        "POST /api/login"
+      ],
+      "auth: rejects wrong password": [
+        "POST /api/login"
+      ],
+      "auth: registration opens the profile": [
+        "POST /api/register"
+      ],
+      "auth: guard redirects anonymous users": [],
+      "auth: logout clears the session and the cart": [
+        "POST /api/login"
+      ],
+      "users: profile shows orders and recommendations": [
+        "POST /api/login"
+      ],
+      "users: renaming updates the header": [
+        "POST /api/login",
+        "PUT /api/users/1"
+      ],
+      "users: recommendation can be added to the cart": [
+        "POST /api/login"
+      ],
+      "users: administrator sees spending per user": [
+        "POST /api/login"
+      ],
+      "orders: checkout places an order": [
+        "POST /api/login",
+        "POST /api/orders"
+      ],
+      "orders: order reduces stock in the catalog": [
+        "POST /api/login",
+        "POST /api/orders"
+      ],
+      "orders: insufficient stock is reported": [
+        "POST /api/login"
+      ],
+      "orders: history lists orders": [
+        "POST /api/login"
+      ],
+      "orders: earlier purchase is shown in the catalog": [
+        "POST /api/login"
+      ],
+      "orders: new address is offered at checkout": [
+        "POST /api/login",
+        "PUT /api/users/1"
+      ]
+    }
+  },
+  "ddd-mfe": {
+    "passed": 23,
+    "total": 23,
+    "failed": [],
+    "firstLoad": {
+      "requests": 21,
+      "bytes": 928779,
+      "gzip": 291933
+    },
+    "writes": {
+      "catalog: lists all products": [],
+      "catalog: filters by text": [],
+      "catalog: filters by category": [],
+      "catalog: opens product details": [],
+      "cart: badge follows additions from the list": [],
+      "cart: addition from details shows a notification": [],
+      "cart: shows lines and total": [],
+      "cart: removes a line": [],
+      "auth: login updates the header": [
+        "POST /api/login"
+      ],
+      "auth: rejects wrong password": [
+        "POST /api/login"
+      ],
+      "auth: registration opens the profile": [
+        "POST /api/register"
+      ],
+      "auth: guard redirects anonymous users": [],
+      "auth: logout clears the session and the cart": [
+        "POST /api/login"
+      ],
+      "users: profile shows orders and recommendations": [
+        "POST /api/login"
+      ],
+      "users: renaming updates the header": [
+        "POST /api/login",
+        "PUT /api/users/1"
+      ],
+      "users: recommendation can be added to the cart": [
+        "POST /api/login"
+      ],
+      "users: administrator sees spending per user": [
+        "POST /api/login"
+      ],
+      "orders: checkout places an order": [
+        "POST /api/login",
+        "POST /api/orders"
+      ],
+      "orders: order reduces stock in the catalog": [
+        "POST /api/login",
+        "POST /api/orders"
+      ],
+      "orders: insufficient stock is reported": [
+        "POST /api/login"
+      ],
+      "orders: history lists orders": [
+        "POST /api/login"
+      ],
+      "orders: earlier purchase is shown in the catalog": [
+        "POST /api/login"
+      ],
+      "orders: new address is offered at checkout": [
+        "POST /api/login",
+        "PUT /api/users/1"
+      ]
+    }
+  },
+  "split-mfe": {
+    "passed": 6,
+    "total": 23,
+    "failed": [
+      {
+        "title": "cart: badge follows additions from the list",
+        "reason": "page.waitForFunction: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "cart: addition from details shows a notification",
+        "reason": "page.waitForFunction: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "cart: shows lines and total",
+        "reason": "page.waitForFunction: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "cart: removes a line",
+        "reason": "locator.click: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "auth: login updates the header",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "auth: registration opens the profile",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "auth: logout clears the session and the cart",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "users: profile shows orders and recommendations",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "users: renaming updates the header",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "users: recommendation can be added to the cart",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "users: administrator sees spending per user",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "orders: checkout places an order",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "orders: order reduces stock in the catalog",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "orders: insufficient stock is reported",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "orders: history lists orders",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "orders: earlier purchase is shown in the catalog",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      },
+      {
+        "title": "orders: new address is offered at checkout",
+        "reason": "locator.waitFor: Timeout 4000ms exceeded."
+      }
+    ],
+    "firstLoad": {
+      "requests": 14,
+      "bytes": 836569,
+      "gzip": 259295
+    },
+    "writes": {
+      "catalog: lists all products": [],
+      "catalog: filters by text": [],
+      "catalog: filters by category": [],
+      "catalog: opens product details": [],
+      "cart: badge follows additions from the list": [],
+      "cart: addition from details shows a notification": [],
+      "cart: shows lines and total": [],
+      "cart: removes a line": [],
+      "auth: login updates the header": [
+        "POST /api/login"
+      ],
+      "auth: rejects wrong password": [
+        "POST /api/login"
+      ],
+      "auth: registration opens the profile": [
+        "POST /api/register"
+      ],
+      "auth: guard redirects anonymous users": [],
+      "auth: logout clears the session and the cart": [
+        "POST /api/login"
+      ],
+      "users: profile shows orders and recommendations": [
+        "POST /api/login"
+      ],
+      "users: renaming updates the header": [
+        "POST /api/login"
+      ],
+      "users: recommendation can be added to the cart": [
+        "POST /api/login"
+      ],
+      "users: administrator sees spending per user": [
+        "POST /api/login"
+      ],
+      "orders: checkout places an order": [
+        "POST /api/login"
+      ],
+      "orders: order reduces stock in the catalog": [
+        "POST /api/login"
+      ],
+      "orders: insufficient stock is reported": [
+        "POST /api/login"
+      ],
+      "orders: history lists orders": [
+        "POST /api/login"
+      ],
+      "orders: earlier purchase is shown in the catalog": [
+        "POST /api/login"
+      ],
+      "orders: new address is offered at checkout": [
+        "POST /api/login"
+      ]
+    }
+  },
+  "splitcore-mfe": {
+    "passed": 23,
+    "total": 23,
+    "failed": [],
+    "firstLoad": {
+      "requests": 20,
+      "bytes": 839375,
+      "gzip": 261741
+    },
+    "writes": {
+      "catalog: lists all products": [],
+      "catalog: filters by text": [],
+      "catalog: filters by category": [],
+      "catalog: opens product details": [],
+      "cart: badge follows additions from the list": [],
+      "cart: addition from details shows a notification": [],
+      "cart: shows lines and total": [],
+      "cart: removes a line": [],
+      "auth: login updates the header": [
+        "POST /api/login"
+      ],
+      "auth: rejects wrong password": [
+        "POST /api/login"
+      ],
+      "auth: registration opens the profile": [
+        "POST /api/register"
+      ],
+      "auth: guard redirects anonymous users": [],
+      "auth: logout clears the session and the cart": [
+        "POST /api/login"
+      ],
+      "users: profile shows orders and recommendations": [
+        "POST /api/login"
+      ],
+      "users: renaming updates the header": [
+        "POST /api/login",
+        "PUT /api/users/1"
+      ],
+      "users: recommendation can be added to the cart": [
+        "POST /api/login"
+      ],
+      "users: administrator sees spending per user": [
+        "POST /api/login"
+      ],
+      "orders: checkout places an order": [
+        "POST /api/login",
+        "POST /api/orders"
+      ],
+      "orders: order reduces stock in the catalog": [
+        "POST /api/login",
+        "POST /api/orders"
+      ],
+      "orders: insufficient stock is reported": [
+        "POST /api/login"
+      ],
+      "orders: history lists orders": [
+        "POST /api/login"
+      ],
+      "orders: earlier purchase is shown in the catalog": [
+        "POST /api/login"
+      ],
+      "orders: new address is offered at checkout": [
+        "POST /api/login",
+        "PUT /api/users/1"
+      ]
+    }
+  }
+}
